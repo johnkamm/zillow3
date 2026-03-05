@@ -1,0 +1,425 @@
+{
+  "total_townships": 30,
+  "townships": [
+    {
+      "township": "Almena",
+      "display_name": "Almena",
+      "county": null,
+      "fips_code": "01600",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 42.1446037240814,
+        "max_lat": 42.4321885779646,
+        "min_lon": -85.97887217003759,
+        "max_lon": -85.665510802059
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-85.97887217003759%2C%22east%22%3A-85.665510802059%2C%22south%22%3A42.1446037240814%2C%22north%22%3A42.4321885779646%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Antwerp",
+      "display_name": "Antwerp",
+      "county": null,
+      "fips_code": "03140",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 42.0570355104782,
+        "max_lat": 42.3448651809839,
+        "min_lon": -85.97869513576079,
+        "max_lon": -85.66460995115851
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-85.97869513576079%2C%22east%22%3A-85.66460995115851%2C%22south%22%3A42.0570355104782%2C%22north%22%3A42.3448651809839%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Baltimore",
+      "display_name": "Baltimore",
+      "county": null,
+      "fips_code": "05020",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 42.4077665414167,
+        "max_lat": 42.6962542401601,
+        "min_lon": -85.4084877150262,
+        "max_lon": -85.09067613572941
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-85.4084877150262%2C%22east%22%3A-85.09067613572941%2C%22south%22%3A42.4077665414167%2C%22north%22%3A42.6962542401601%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Beaverton",
+      "display_name": "Beaverton (Gladwin)",
+      "county": "Gladwin",
+      "fips_code": "06680",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 43.714578225119496,
+        "max_lat": 44.0021317856586,
+        "min_lon": -84.706473238405,
+        "max_lon": -84.38490768084141
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-84.706473238405%2C%22east%22%3A-84.38490768084141%2C%22south%22%3A43.714578225119496%2C%22north%22%3A44.0021317856586%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Beaverton",
+      "display_name": "Beaverton (Gladwin)",
+      "county": "Gladwin",
+      "fips_code": "06660",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 43.772399103559096,
+        "max_lat": 43.990451656391905,
+        "min_lon": -84.60524842374629,
+        "max_lon": -84.3702660744605
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-84.60524842374629%2C%22east%22%3A-84.3702660744605%2C%22south%22%3A43.772399103559096%2C%22north%22%3A43.990451656391905%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Bedford",
+      "display_name": "Bedford (Calhoun)",
+      "county": "Calhoun",
+      "fips_code": "06720",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 42.232735566510996,
+        "max_lat": 42.5206771209612,
+        "min_lon": -85.39956191377209,
+        "max_lon": -85.08070250156851
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-85.39956191377209%2C%22east%22%3A-85.08070250156851%2C%22south%22%3A42.232735566510996%2C%22north%22%3A42.5206771209612%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Bedford",
+      "display_name": "Bedford (Monroe)",
+      "county": "Monroe",
+      "fips_code": "06740",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 41.627495718995796,
+        "max_lat": 41.9236017200031,
+        "min_lon": -83.7500444383236,
+        "max_lon": -83.4285298841179
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-83.7500444383236%2C%22east%22%3A-83.4285298841179%2C%22south%22%3A41.627495718995796%2C%22north%22%3A41.9236017200031%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Brown",
+      "display_name": "Brown",
+      "county": null,
+      "fips_code": "11160",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 44.1551187768926,
+        "max_lat": 44.4456204142496,
+        "min_lon": -86.283418231017,
+        "max_lon": -85.9611431159319
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-86.283418231017%2C%22east%22%3A-85.9611431159319%2C%22south%22%3A44.1551187768926%2C%22north%22%3A44.4456204142496%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Brown City",
+      "display_name": "Brown City",
+      "county": null,
+      "fips_code": "11180",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 43.1033208508292,
+        "max_lat": 43.3195193143121,
+        "min_lon": -83.10226612408229,
+        "max_lon": -82.8713924048734
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-83.10226612408229%2C%22east%22%3A-82.8713924048734%2C%22south%22%3A43.1033208508292%2C%22north%22%3A43.3195193143121%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Jefferson",
+      "display_name": "Jefferson (Cass)",
+      "county": "Cass",
+      "fips_code": "41600",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 41.710662391431896,
+        "max_lat": 41.9977357221137,
+        "min_lon": -86.20820787342919,
+        "max_lon": -85.8906769845659
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-86.20820787342919%2C%22east%22%3A-85.8906769845659%2C%22south%22%3A41.710662391431896%2C%22north%22%3A41.9977357221137%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Jefferson",
+      "display_name": "Jefferson (Hillsdale)",
+      "county": "Hillsdale",
+      "fips_code": "41620",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 41.711074591684095,
+        "max_lat": 41.9983805966028,
+        "min_lon": -84.69293305060779,
+        "max_lon": -84.376059708556
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-84.69293305060779%2C%22east%22%3A-84.376059708556%2C%22south%22%3A41.711074591684095%2C%22north%22%3A41.9983805966028%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Lawrence",
+      "display_name": "Lawrence",
+      "county": null,
+      "fips_code": "46460",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 42.056668302659,
+        "max_lat": 42.352273274870704,
+        "min_lon": -86.20859067975529,
+        "max_lon": -85.89277681328231
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-86.20859067975529%2C%22east%22%3A-85.89277681328231%2C%22south%22%3A42.056668302659%2C%22north%22%3A42.352273274870704%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Leavitt",
+      "display_name": "Leavitt",
+      "county": null,
+      "fips_code": "46560",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 43.541154427829795,
+        "max_lat": 43.8294678989964,
+        "min_lon": -86.2581431400358,
+        "max_lon": -85.9391634241513
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-86.2581431400358%2C%22east%22%3A-85.9391634241513%2C%22south%22%3A43.541154427829795%2C%22north%22%3A43.8294678989964%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Penn",
+      "display_name": "Penn",
+      "county": null,
+      "fips_code": "63380",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 41.7970435622629,
+        "max_lat": 42.0837742286401,
+        "min_lon": -86.09122614673399,
+        "max_lon": -85.77534612005911
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-86.09122614673399%2C%22east%22%3A-85.77534612005911%2C%22south%22%3A41.7970435622629%2C%22north%22%3A42.0837742286401%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Pulaski",
+      "display_name": "Pulaski",
+      "county": null,
+      "fips_code": "66440",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 41.9703443788818,
+        "max_lat": 42.260041501001304,
+        "min_lon": -84.8114861936181,
+        "max_lon": -84.4929408989915
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-84.8114861936181%2C%22east%22%3A-84.4929408989915%2C%22south%22%3A41.9703443788818%2C%22north%22%3A42.260041501001304%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Rutland",
+      "display_name": "Rutland",
+      "county": null,
+      "fips_code": "70420",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 42.4949839013849,
+        "max_lat": 42.7825406351809,
+        "min_lon": -85.5272845268872,
+        "max_lon": -85.2080308511229
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-85.5272845268872%2C%22east%22%3A-85.2080308511229%2C%22south%22%3A42.4949839013849%2C%22north%22%3A42.7825406351809%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Watervliet",
+      "display_name": "Watervliet (Berrien)",
+      "county": "Berrien",
+      "fips_code": "84520",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 42.0571223616533,
+        "max_lat": 42.3435358248189,
+        "min_lon": -86.38624624291869,
+        "max_lon": -86.1229120383294
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-86.38624624291869%2C%22east%22%3A-86.1229120383294%2C%22south%22%3A42.0571223616533%2C%22north%22%3A42.3435358248189%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Watervliet",
+      "display_name": "Watervliet (Berrien)",
+      "county": "Berrien",
+      "fips_code": "84500",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 42.0787756986797,
+        "max_lat": 42.298612968346305,
+        "min_lon": -86.3717247014998,
+        "max_lon": -86.14250802999801
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-86.3717247014998%2C%22east%22%3A-86.14250802999801%2C%22south%22%3A42.0787756986797%2C%22north%22%3A42.298612968346305%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Waverly",
+      "display_name": "Waverly (Cheboygan)",
+      "county": "Cheboygan",
+      "fips_code": "84760",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 45.268314818754696,
+        "max_lat": 45.5594938702394,
+        "min_lon": -84.53024868584909,
+        "max_lon": -84.1473046101722
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-84.53024868584909%2C%22east%22%3A-84.1473046101722%2C%22south%22%3A45.268314818754696%2C%22north%22%3A45.5594938702394%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Waverly",
+      "display_name": "Waverly (Van Buren)",
+      "county": "Van Buren",
+      "fips_code": "84820",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 42.1439583701809,
+        "max_lat": 42.4322627900551,
+        "min_lon": -86.0951766851337,
+        "max_lon": -85.7786951357608
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-86.0951766851337%2C%22east%22%3A-85.7786951357608%2C%22south%22%3A42.1439583701809%2C%22north%22%3A42.4322627900551%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Windsor",
+      "display_name": "Windsor",
+      "county": null,
+      "fips_code": "87840",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 42.496540307568395,
+        "max_lat": 42.783155133937,
+        "min_lon": -84.81994737944869,
+        "max_lon": -84.5024839014399
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-84.81994737944869%2C%22east%22%3A-84.5024839014399%2C%22south%22%3A42.496540307568395%2C%22north%22%3A42.783155133937%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Easton",
+      "display_name": "Easton",
+      "county": null,
+      "fips_code": "24220",
+      "classification": "YQ",
+      "bbox": {
+        "min_lat": 42.8398126347056,
+        "max_lat": 43.132420495146604,
+        "min_lon": -85.29393519527,
+        "max_lon": -84.9750255154548
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-85.29393519527%2C%22east%22%3A-84.9750255154548%2C%22south%22%3A42.8398126347056%2C%22north%22%3A43.132420495146604%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Parma",
+      "display_name": "Parma",
+      "county": null,
+      "fips_code": "62760",
+      "classification": "YQ",
+      "bbox": {
+        "min_lat": 42.146820182193196,
+        "max_lat": 42.4348330004595,
+        "min_lon": -84.8185747213492,
+        "max_lon": -84.49970495215621
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-84.8185747213492%2C%22east%22%3A-84.49970495215621%2C%22south%22%3A42.146820182193196%2C%22north%22%3A42.4348330004595%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Saugatuck",
+      "display_name": "Saugatuck (Allegan)",
+      "county": "Allegan",
+      "fips_code": "71720",
+      "classification": "YQ",
+      "bbox": {
+        "min_lat": 42.4930903962499,
+        "max_lat": 42.7816021754219,
+        "min_lon": -86.32921903208869,
+        "max_lon": -86.0329175143278
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-86.32921903208869%2C%22east%22%3A-86.0329175143278%2C%22south%22%3A42.4930903962499%2C%22north%22%3A42.7816021754219%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Saugatuck",
+      "display_name": "Saugatuck (Allegan)",
+      "county": "Allegan",
+      "fips_code": "71700",
+      "classification": "YQ",
+      "bbox": {
+        "min_lat": 42.5455510184887,
+        "max_lat": 42.7763595656356,
+        "min_lon": -86.3236959547626,
+        "max_lon": -86.0909999320562
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-86.3236959547626%2C%22east%22%3A-86.0909999320562%2C%22south%22%3A42.5455510184887%2C%22north%22%3A42.7763595656356%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Kalamazoo",
+      "display_name": "Kalamazoo (Kalamazoo)",
+      "county": "Kalamazoo",
+      "fips_code": "42180",
+      "classification": "M",
+      "bbox": {
+        "min_lat": 42.1667144838872,
+        "max_lat": 42.4329171834084,
+        "min_lon": -85.74815559601619,
+        "max_lon": -85.43071074684191
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-85.74815559601619%2C%22east%22%3A-85.43071074684191%2C%22south%22%3A42.1667144838872%2C%22north%22%3A42.4329171834084%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Kalamazoo",
+      "display_name": "Kalamazoo (Kalamazoo)",
+      "county": "Kalamazoo",
+      "fips_code": "42160",
+      "classification": "M",
+      "bbox": {
+        "min_lat": 42.1155722126962,
+        "max_lat": 42.4327603184911,
+        "min_lon": -85.7627227833912,
+        "max_lon": -85.43060595480601
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-85.7627227833912%2C%22east%22%3A-85.43060595480601%2C%22south%22%3A42.1155722126962%2C%22north%22%3A42.4327603184911%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Marcellus",
+      "display_name": "Marcellus",
+      "county": null,
+      "fips_code": "51480",
+      "classification": "M",
+      "bbox": {
+        "min_lat": 41.8835025350183,
+        "max_lat": 42.1694532786857,
+        "min_lon": -85.9771216386109,
+        "max_lon": -85.66122035702071
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-85.9771216386109%2C%22east%22%3A-85.66122035702071%2C%22south%22%3A41.8835025350183%2C%22north%22%3A42.1694532786857%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "New Field",
+      "display_name": "New Field",
+      "county": null,
+      "fips_code": "57300",
+      "classification": "M",
+      "bbox": {
+        "min_lat": 43.4541898599712,
+        "max_lat": 43.7421773762038,
+        "min_lon": -86.25894087883759,
+        "max_lon": -85.9392228296866
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-86.25894087883759%2C%22east%22%3A-85.9392228296866%2C%22south%22%3A43.4541898599712%2C%22north%22%3A43.7421773762038%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Orion",
+      "display_name": "Orion",
+      "county": null,
+      "fips_code": "61100",
+      "classification": "M",
+      "bbox": {
+        "min_lat": 42.6059962345483,
+        "max_lat": 42.8979300612785,
+        "min_lon": -83.4329786045612,
+        "max_lon": -83.11403171508951
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-83.4329786045612%2C%22east%22%3A-83.11403171508951%2C%22south%22%3A42.6059962345483%2C%22north%22%3A42.8979300612785%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    }
+  ]
+}

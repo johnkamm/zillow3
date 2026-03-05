@@ -1,0 +1,280 @@
+{
+  "combined_search": {
+    "name": "All Target Townships",
+    "bbox": {
+      "min_lat": 41.7274957189958,
+      "max_lat": 45.4594938702394,
+      "min_lon": -86.2862462429187,
+      "max_lon": -82.9713924048734,
+      "center_lat": 43.5934947946176,
+      "center_lon": -84.62881932389604
+    },
+    "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-86.2862462429187%2C%22east%22%3A-82.9713924048734%2C%22south%22%3A41.7274957189958%2C%22north%22%3A45.4594938702394%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+  },
+  "individual_townships": [
+    {
+      "township": "Almena",
+      "fips_code": "01600",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 42.2446037240814,
+        "max_lat": 42.3321885779646,
+        "min_lon": -85.8788721700376,
+        "max_lon": -85.765510802059
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-85.8788721700376%2C%22east%22%3A-85.765510802059%2C%22south%22%3A42.2446037240814%2C%22north%22%3A42.3321885779646%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Antwerp",
+      "fips_code": "03140",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 42.1570355104782,
+        "max_lat": 42.2448651809839,
+        "min_lon": -85.8786951357608,
+        "max_lon": -85.7646099511585
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-85.8786951357608%2C%22east%22%3A-85.7646099511585%2C%22south%22%3A42.1570355104782%2C%22north%22%3A42.2448651809839%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Baltimore",
+      "fips_code": "05020",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 42.5077665414167,
+        "max_lat": 42.5962542401601,
+        "min_lon": -85.3084877150262,
+        "max_lon": -85.1906761357294
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-85.3084877150262%2C%22east%22%3A-85.1906761357294%2C%22south%22%3A42.5077665414167%2C%22north%22%3A42.5962542401601%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Beaverton",
+      "fips_code": "06660",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 43.8723991035591,
+        "max_lat": 43.8904516563919,
+        "min_lon": -84.5052484237463,
+        "max_lon": -84.4702660744605
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-84.5052484237463%2C%22east%22%3A-84.4702660744605%2C%22south%22%3A43.8723991035591%2C%22north%22%3A43.8904516563919%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Bedford",
+      "fips_code": "06740",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 41.7274957189958,
+        "max_lat": 41.8236017200031,
+        "min_lon": -83.6500444383236,
+        "max_lon": -83.5285298841179
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-83.6500444383236%2C%22east%22%3A-83.5285298841179%2C%22south%22%3A41.7274957189958%2C%22north%22%3A41.8236017200031%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Brown",
+      "fips_code": "11160",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 44.2551187768926,
+        "max_lat": 44.3456204142496,
+        "min_lon": -86.183418231017,
+        "max_lon": -86.0611431159319
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-86.183418231017%2C%22east%22%3A-86.0611431159319%2C%22south%22%3A44.2551187768926%2C%22north%22%3A44.3456204142496%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Brown City",
+      "fips_code": "11180",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 43.2033208508292,
+        "max_lat": 43.2195193143121,
+        "min_lon": -83.0022661240823,
+        "max_lon": -82.9713924048734
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-83.0022661240823%2C%22east%22%3A-82.9713924048734%2C%22south%22%3A43.2033208508292%2C%22north%22%3A43.2195193143121%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Jefferson",
+      "fips_code": "41600",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 41.8106623914319,
+        "max_lat": 41.8977357221137,
+        "min_lon": -86.1082078734292,
+        "max_lon": -85.9906769845659
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-86.1082078734292%2C%22east%22%3A-85.9906769845659%2C%22south%22%3A41.8106623914319%2C%22north%22%3A41.8977357221137%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Lawrence",
+      "fips_code": "46460",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 42.156668302659,
+        "max_lat": 42.2522732748707,
+        "min_lon": -86.1085906797553,
+        "max_lon": -85.9927768132823
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-86.1085906797553%2C%22east%22%3A-85.9927768132823%2C%22south%22%3A42.156668302659%2C%22north%22%3A42.2522732748707%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Leavitt",
+      "fips_code": "46560",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 43.6411544278298,
+        "max_lat": 43.7294678989964,
+        "min_lon": -86.1581431400358,
+        "max_lon": -86.0391634241513
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-86.1581431400358%2C%22east%22%3A-86.0391634241513%2C%22south%22%3A43.6411544278298%2C%22north%22%3A43.7294678989964%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Penn",
+      "fips_code": "63380",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 41.8970435622629,
+        "max_lat": 41.9837742286401,
+        "min_lon": -85.991226146734,
+        "max_lon": -85.8753461200591
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-85.991226146734%2C%22east%22%3A-85.8753461200591%2C%22south%22%3A41.8970435622629%2C%22north%22%3A41.9837742286401%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Pulaski",
+      "fips_code": "66440",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 42.0703443788818,
+        "max_lat": 42.1600415010013,
+        "min_lon": -84.7114861936181,
+        "max_lon": -84.5929408989915
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-84.7114861936181%2C%22east%22%3A-84.5929408989915%2C%22south%22%3A42.0703443788818%2C%22north%22%3A42.1600415010013%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Rutland",
+      "fips_code": "70420",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 42.5949839013849,
+        "max_lat": 42.6825406351809,
+        "min_lon": -85.4272845268872,
+        "max_lon": -85.3080308511229
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-85.4272845268872%2C%22east%22%3A-85.3080308511229%2C%22south%22%3A42.5949839013849%2C%22north%22%3A42.6825406351809%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Watervliet",
+      "fips_code": "84500",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 42.1787756986797,
+        "max_lat": 42.1986129683463,
+        "min_lon": -86.2717247014998,
+        "max_lon": -86.242508029998
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-86.2717247014998%2C%22east%22%3A-86.242508029998%2C%22south%22%3A42.1787756986797%2C%22north%22%3A42.1986129683463%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Waverly",
+      "fips_code": "84820",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 42.2439583701809,
+        "max_lat": 42.3322627900551,
+        "min_lon": -85.9951766851337,
+        "max_lon": -85.8786951357608
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-85.9951766851337%2C%22east%22%3A-85.8786951357608%2C%22south%22%3A42.2439583701809%2C%22north%22%3A42.3322627900551%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Windsor",
+      "fips_code": "87840",
+      "classification": "Y",
+      "bbox": {
+        "min_lat": 42.5965403075684,
+        "max_lat": 42.683155133937,
+        "min_lon": -84.7199473794487,
+        "max_lon": -84.6024839014399
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-84.7199473794487%2C%22east%22%3A-84.6024839014399%2C%22south%22%3A42.5965403075684%2C%22north%22%3A42.683155133937%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Easton",
+      "fips_code": "24220",
+      "classification": "YQ",
+      "bbox": {
+        "min_lat": 42.9398126347056,
+        "max_lat": 43.0324204951466,
+        "min_lon": -85.19393519527,
+        "max_lon": -85.0750255154548
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-85.19393519527%2C%22east%22%3A-85.0750255154548%2C%22south%22%3A42.9398126347056%2C%22north%22%3A43.0324204951466%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Parma",
+      "fips_code": "62760",
+      "classification": "YQ",
+      "bbox": {
+        "min_lat": 42.2468201821932,
+        "max_lat": 42.3348330004595,
+        "min_lon": -84.7185747213492,
+        "max_lon": -84.5997049521562
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-84.7185747213492%2C%22east%22%3A-84.5997049521562%2C%22south%22%3A42.2468201821932%2C%22north%22%3A42.3348330004595%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Saugatuck",
+      "fips_code": "71700",
+      "classification": "YQ",
+      "bbox": {
+        "min_lat": 42.6455510184887,
+        "max_lat": 42.6763595656356,
+        "min_lon": -86.2236959547626,
+        "max_lon": -86.1909999320562
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-86.2236959547626%2C%22east%22%3A-86.1909999320562%2C%22south%22%3A42.6455510184887%2C%22north%22%3A42.6763595656356%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Kalamazoo",
+      "fips_code": "42160",
+      "classification": "M",
+      "bbox": {
+        "min_lat": 42.2155722126962,
+        "max_lat": 42.3327603184911,
+        "min_lon": -85.6627227833912,
+        "max_lon": -85.530605954806
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-85.6627227833912%2C%22east%22%3A-85.530605954806%2C%22south%22%3A42.2155722126962%2C%22north%22%3A42.3327603184911%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Marcellus",
+      "fips_code": "51480",
+      "classification": "M",
+      "bbox": {
+        "min_lat": 41.9835025350183,
+        "max_lat": 42.0694532786857,
+        "min_lon": -85.8771216386109,
+        "max_lon": -85.7612203570207
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-85.8771216386109%2C%22east%22%3A-85.7612203570207%2C%22south%22%3A41.9835025350183%2C%22north%22%3A42.0694532786857%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    },
+    {
+      "township": "Orion",
+      "fips_code": "61100",
+      "classification": "M",
+      "bbox": {
+        "min_lat": 42.7059962345483,
+        "max_lat": 42.7979300612785,
+        "min_lon": -83.3329786045612,
+        "max_lon": -83.2140317150895
+      },
+      "url": "https://www.zillow.com/homes/for_sale/?searchQueryState=%7B%22isMapVisible%22%3Atrue%2C%22mapBounds%22%3A%7B%22west%22%3A-83.3329786045612%2C%22east%22%3A-83.2140317150895%2C%22south%22%3A42.7059962345483%2C%22north%22%3A42.7979300612785%7D%2C%22mapZoom%22%3A12%2C%22filterState%22%3A%7B%22sort%22%3A%7B%22value%22%3A%22days%22%7D%2C%22lot%22%3A%7B%22min%22%3A871200%2C%22max%22%3Anull%7D%7D%2C%22isListVisible%22%3Atrue%7D"
+    }
+  ]
+}
